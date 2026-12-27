@@ -17,17 +17,20 @@
     {
       "file": "CatNetMon V1 User Guide.pdf",
       "bytes": 2279901,
-      "sha256": "4cc82e7d430a9da3cc0c780df320464d83af586bc50ad58f20b55e90a1c96904"
+      "sha256": "4cc82e7d430a9da3cc0c780df320464d83af586bc50ad58f20b55e90a1c96904",
+      "releaseAsset": "CatNetMon.V1.User.Guide.pdf"
     },
     {
       "file": "CatNetMon V1 Quick Start.pdf",
-      "bytes": 54850,
-      "sha256": "721125889e0cbb631380bfc29900c769463ea41f3c613a432edd1547f63a01a2"
+      "bytes": 55518,
+      "sha256": "b2d800da2b1fc513fb8c5a75b67ad06d3aa539609a5007bc1eb26c36f59456d9",
+      "releaseAsset": "CatNetMon.V1.Quick.Start.pdf"
     },
     {
       "file": "CatNetMon Mac Migration Guide.pdf",
       "bytes": 51964,
-      "sha256": "4b3cbe55c9a448d7570f293237afb4657d0b9ed3ccd8e8eff8adc8aad5edc31d"
+      "sha256": "4b3cbe55c9a448d7570f293237afb4657d0b9ed3ccd8e8eff8adc8aad5edc31d",
+      "releaseAsset": "CatNetMon.Mac.Migration.Guide.pdf"
     }
   ],
   "windowsStatus": "Final public package pending"
