@@ -1,0 +1,20 @@
+# CatNetMon v1 Capabilities and Practical Limits
+
+Version 1.0.0, Mac build 1.0.29, 27 December 2026.
+
+CatNetMon focuses on helping you review your own Home network without claiming certainty or taking control of your router. Some limits come from how devices and networks behave; expanding others would require deeper integration and potentially more access to private network information.
+
+- **Clues you can judge.** CatNetMon shows names, addresses, manufacturer and local-service clues, then keeps your review decision. These clues may be absent, stale or shared by several products; private or randomised MAC addresses can make one device appear under another address. No clue alone proves identity or safety.
+- **Review without automatic enforcement.** You can mark a device suspicious for follow-up. **This does not block or disconnect the device, or change your router or firewall.** If you decide access should change, verify the device independently and use your network equipment's controls.
+- **Discovery within a device's reachability.** Local scans show what CatNetMon can observe at the time. Sleeping, isolated, firewalled or non-responsive devices may be missed, so an Offline result does not prove that a device has left the network. Before a successful scan in the current launch, saved presence is shown as **Not yet checked**. A **Last known IP** can be old or reused by another device; Ping alone does not establish the saved device's identity. If a known-awake device is missed, preserve a support bundle before Ping, rescan or restart. Earlier intermittent false-Offline behaviour remains under observation; later successful tests do not establish a permanent fix.
+- **Signal details where available.** The app shows connection information available to the computer. Another device's Wi-Fi signal strength generally requires information from its router or access point, which CatNetMon may not have.
+- **Progress suited to the work.** The scan checks saved devices that were not found during its main sweep. Large inventories and unresponsive devices can make a scan take longer. The progress bar shows work completed, not an exact finishing time; Cancel remains available.
+- **The right copy for each purpose.** Database Backup protects the local SQLite record. JSON Export supports interchange of device and Security History data; CSV Export produces a device list for analysis. **JSON and CSV are not complete database-recovery backups.** Keep a separate copy of a verified database backup when you need recovery protection.
+- **You control support sharing.** CatNetMon lists log filenames and sizes and asks before saving a support ZIP. Logs can contain local addresses and device names; they are not fully redacted, attached or sent automatically. Inspect the ZIP before choosing whether to share it.
+- **A protected Home-network boundary.** CatNetMon learns one Home network. Confirm it carefully during first-time setup. Later launches verify the saved Home quietly and scan automatically on a match; a different or unverifiable connection blocks the attempt. Do not remove or replace Home records merely to dismiss a warning.
+
+Package-specific warnings, signing status, final installation requirements and unresolved field evidence belong in the final release notes and must be reviewed separately before publication.
+
+## Mac package identity and evidence
+
+The accepted Mac package is public version 1.0.0, internal build 1.0.29. Its interface and logs still show the generic Build 1.0.0 label; identify the exact package using its filename and release notes. A mesh network node was intermittently missed in earlier testing. It was Online on both 1.0.29 acceptance launches after a reported MoCA 2.5 backhaul change; no software fix or complete-discovery claim follows. Existing hotel refusal/data-preservation and return-Home recognition evidence is accepted as sufficient; no additional different-gateway test is required. Uninterrupted connection switching remains unverified and deferred. Home checks sample the connection; continuous network authentication is not claimed.

@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "price": "Free",
+  "packages": [
+    {
+      "platform": "macOS Apple Silicon",
+      "file": "CatNetMon-1.0.0-macOS-arm64-build1.0.29.dmg",
+      "bytes": 135850769,
+      "sha256": "2f93e6323ee54ccc2e0c7b6c6edb89c9dc6edc9c373dfba23e56f2a29e224aae",
+      "macBuild": "1.0.29",
+      "signing": "Developer ID signed",
+      "notarisation": "Accepted; ticket stapled; Gatekeeper accepted",
+      "status": "Accepted Mac release package"
+    }
+  ],
+  "documents": [
+    {
+      "file": "CatNetMon V1 User Guide.pdf",
+      "bytes": 2279901,
+      "sha256": "4cc82e7d430a9da3cc0c780df320464d83af586bc50ad58f20b55e90a1c96904"
+    },
+    {
+      "file": "CatNetMon V1 Quick Start.pdf",
+      "bytes": 54850,
+      "sha256": "721125889e0cbb631380bfc29900c769463ea41f3c613a432edd1547f63a01a2"
+    },
+    {
+      "file": "CatNetMon Mac Migration Guide.pdf",
+      "bytes": 51964,
+      "sha256": "4b3cbe55c9a448d7570f293237afb4657d0b9ed3ccd8e8eff8adc8aad5edc31d"
+    }
+  ],
+  "windowsStatus": "Final public package pending"
+}
